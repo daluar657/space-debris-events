@@ -1,33 +1,13 @@
 events:
 
-  - title: 16th EASN International Conference
-    link: https://easnconference.eu/
-    startDate: 2026-10-27
-    endDate: 2026-10-30
-    location: Toulouse, France
-    continent: Europe
-    
-  - title: 8th Summit for Space Sustainability
-    startDate: 2026-11-04
-    endDate: 2026-11-05
-    location: Brasília, Brazil
-    continent: South America
-    link: https://www.swfsummit.org/
-
-  - title: MASTER workshop - connecting observations and modelling
-    startDate: 2026-11-17
-    endDate: 2026-11-18
-    location: Darmstadt, Germany
-    continent: Europe
-    link: https://indico.esa.int/event/675/
-
-  - title: GNOSIS Conference 2026
-    startDate: 2026-11-24
-    endDate: 2026-11-25
+  - title: Webinar: Data Questionnaire Template for Life Cycle Assessment
+    startDate: 2026-12-15
+    endDate: 2026-12-15
     location: Online
     continent: Online
-    link: https://gnosisnetwork.org/gnosis26/
+    link: https://events.teams.microsoft.com/event/efee390e-10a5-4e9c-92a9-00ee26232584@9a5cacd0-2bef-4dd7-ac5c-7ebe1f54f495?source=copyLinkOneEventsShareDialog
 
+  
 # 2027
 
   - title: 37th AIAA/AAS Space Flight Mechanics Meeting
@@ -110,6 +90,30 @@ events:
     link: https://cosparhq.cnes.fr
 
 pastEvents:
+  - title: 16th EASN International Conference
+    link: https://easnconference.eu/
+    startDate: 2026-10-27
+    endDate: 2026-10-30
+    location: Toulouse, France
+    continent: Europe
+  - title: 8th Summit for Space Sustainability
+    startDate: 2026-11-04
+    endDate: 2026-11-05
+    location: Brasília, Brazil
+    continent: South America
+    link: https://www.swfsummit.org/
+  - title: MASTER workshop - connecting observations and modelling
+    startDate: 2026-11-17
+    endDate: 2026-11-18
+    location: Darmstadt, Germany
+    continent: Europe
+    link: https://indico.esa.int/event/675/
+  - title: GNOSIS Conference 2026
+    startDate: 2026-11-24
+    endDate: 2026-11-25
+    location: Online
+    continent: Online
+    link: https://gnosisnetwork.org/gnosis26/
   - title: 46th COSPAR Scientific Assembly
     startDate: 2026-08-01
     endDate: 2026-08-09
