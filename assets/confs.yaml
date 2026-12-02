@@ -1,12 +1,11 @@
 events:
 
-  - title: Webinar: Data Questionnaire Template for Life Cycle Assessment
+  - title: "Webinar: Data Questionnaire Template for Life Cycle Assessment"
     startDate: 2026-12-15
     endDate: 2026-12-15
     location: Online
     continent: Online
     link: https://events.teams.microsoft.com/event/efee390e-10a5-4e9c-92a9-00ee26232584@9a5cacd0-2bef-4dd7-ac5c-7ebe1f54f495?source=copyLinkOneEventsShareDialog
-
   
 # 2027
 
@@ -17,7 +16,7 @@ events:
     continent: North America
     link: https://www.space-flight.org/docs/2027_winter/2027_winter.html
 
-  - title: 3rd Workshop - Atmospheric Impacts of Spacecraft Launch and Re-entry
+  - title: 3rd Workshop on Atmospheric Impacts of Spacecraft Launch and Re-entry
     startDate: 2027-02-01
     endDate: 2027-02-03
     location: ESTEC, Noordwijk, Netherlands
