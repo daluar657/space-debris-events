@@ -30,12 +30,26 @@ events:
     continent: North America
     link: https://www.strausscenter.org/events/turning-conjunctions-into-coordination-13th-annual-space-traffic-conference/
 
+  - title: Design for Demise Days 2027
+    startDate: 2027-03-23
+    endDate: 2027-03-25
+    location: Cologne, Germany
+    continent: Europe
+    link: https://indico.esa.int/event/713/
+
   - title: 6th IAA Conference on Space Situational Awareness (ICSSA)
     startDate: 2027-04-20
     endDate: 2027-04-22
     location: Naples, Italy
     continent: Europe
     link: https://ufcd.cventevents.com/event/icssa/summary
+
+  - title: 19th International Conference on Space Operations (SpaceOps)
+    startDate: 2027-05-10
+    endDate: 2027-05-14
+    location: Munich, Germany
+    continent: Europe
+    link: https://spaceops2027.org
 
   - title: 12th European Conference for AeroSpace Sciences (EUCASS)
     startDate: 2027-06-28
@@ -44,12 +58,12 @@ events:
     continent: Europe
     link: https://eucass2027.eu/
 
-  - title: 19th International Conference on Space Operations (SpaceOps)
-    startDate: 2027-05-10
-    endDate: 2027-05-14
-    location: Munich, Germany
+  - title: "SPACEMON: Space Environment Monitoring Workshop 2027"
+    startDate: 2027-06-07
+    endDate: 2027-06-09
+    location: ESTEC, Noordwijk, Netherlands
     continent: Europe
-    link: https://spaceops2027.org
+    link: https://indico.esa.int/event/694/
 
   - title: 78th International Astronautical Congress (IAC)
     startDate: 2027-09-27
